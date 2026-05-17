@@ -1,6 +1,6 @@
 ### Talk: &ldquo;Why aren&rsquo;t all of our graphs interactive?&rdquo;
 
-See it in action [here](http://www.biostat.wisc.edu/~kbroman/talks/InteractiveGraphs).
+See it in action [here](https://kbroman.org/Talk_InteractiveGraphs1).
 
 These are slides for a talk I gave for the Department of Biostatistics
 at Johns Hopkins University on 5 Oct 2012.
